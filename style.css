@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: lightblue;
+}
+
+.tools {
+    margin: 15px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+canvas {
+    background-color: white;
+    border: 2px solid black;
+    cursor: crosshair;
+}
